@@ -431,6 +431,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [CryptoAnimon](https://cryptoanimon.com/en/) - Rebuilds wallet positions from fills with mark-to-market PnL per round and trade alerts.
 - [Datawallet Hyperliquid whale tracker](https://www.datawallet.com/hyperliquid-whale-tracker) - Live list of every $1M+ Hyperliquid position with bias by coin and liquidation levels.
 - [TraderSpy](https://traderspy.app) - Smart-money tracker for top traders on Hyperliquid alongside Binance, Bybit and OKX.
+- [Fera Terra](https://feraterra.app/whales) - Read-only wallet auditor and leaderboard ranking whales by net follower PnL after L2 slippage.
 
 ### Market Data
 
